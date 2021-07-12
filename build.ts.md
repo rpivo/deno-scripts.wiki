@@ -3,7 +3,7 @@
 ## Requirements
 
 - 🆕 &nbsp; The build script **MUST** run the clean script before building.
-- 🆕 &nbsp; The build script **MUST** lint all source code before building.
+- 🆕 🔬 The build script **MUST** lint all source code before building.
 - 🆕 &nbsp; The build script **MUST** alert the user when building has started.
 - 🆕 &nbsp; The build script **MUST** alert the user when building is complete.
 - 🆕 &nbsp; The build script **MUST** alert the user when building is unsuccessful, providing as much information as possible.
