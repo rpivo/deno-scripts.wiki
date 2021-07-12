@@ -23,7 +23,7 @@ Each document in this wiki shall be subject to maturity levels. These maturity l
 ## Requirement Statuses
 
 Additionally, each requirement **MUST** have an icon prefix that describes its status. **Note that these conditions are based on whether or not the requirement has written tests that expect the requirement to work, and not whether or not the requirement is actually implemented.**
-- 🚧 This requirement is in progress.
+- 🚧 &nbsp;This requirement is in progress.
 - ❌ This requirement is deprecated.
 - ⛔️ This requirement is blocked.
 - ✅ This requirement is complete.
