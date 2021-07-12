@@ -3,6 +3,9 @@
 ## Requirements
 
 - 🆕 &nbsp; The build script **MUST** lint all source code before building.
+- 🆕 &nbsp; The build script **MUST** alert the user when building has started.
+- 🆕 &nbsp; The build script **MUST** alert the user when building is complete.
+- 🆕 &nbsp; The build script **MUST** alert the user when building is unsuccessful, providing as much information as possible.
 - 🆕 &nbsp; The build script **MUST** format all source code before building.
 - 🆕 &nbsp; The build script **MUST** exit the process and display an error for the user if an unfixable error is found while linting or formatting.
 - 🆕 &nbsp; The build script **MUST** bundle all source code after linting and formatting.
