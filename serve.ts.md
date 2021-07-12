@@ -9,3 +9,5 @@
 - 🆕 The serve script **MUST** automatically open localhost:0 in the default browser after the server has been created.
 - 🆕 The serve script **MUST** refresh any open pages in the browser when a new build of the served application is detected.
 - 🆕 The serve script **MUST** provide feedback in the form of error or warning messages if there are any issues serving any files.
+- 🆕 The serve script **SHOULD** provide a flag to set the port.
+- 🆕 The serve script **SHOULD** provide a flag to disable refresh.
