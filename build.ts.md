@@ -11,5 +11,5 @@
 - 🆕 &nbsp; The build script **MUST** exit the process and display an error for the user if an unfixable error is found while linting or formatting.
 - 🆕 &nbsp; The build script **MUST** bundle all source code after linting and formatting.
 - 🆕 &nbsp; The build script **MUST** deposit the bundled code in the "dist" folder after bundling.
-- 🆕 &nbsp; The build script **SHOULD** provide a flag for the target folder to deposit the bundled files.
-- 🆕 &nbsp; The build script **SHOULD** provide a flag for the source folder to be built.
+- 🆕 &nbsp; The build script **SHOULD** provide a flag to set the target folder to deposit the bundled files.
+- 🆕 &nbsp; The build script **SHOULD** provide a flag to set the source folder to be built.
