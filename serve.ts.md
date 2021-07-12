@@ -2,6 +2,7 @@
 
 ## Requirements
 
+- 🆕 &nbsp; The serve script **MUST** alert the user once the server is functional, providing a link to the served port.
 - 🆕 &nbsp; The serve script **MUST** create a server on localhost:0.
 - 🆕 &nbsp; By creating a connection to localhost:0 ,the serve script **MUST** pick a random localhost port to serve on, so long as that port is not in use.
 - 🆕 &nbsp; The serve script **MUST** provide an error message if the server could not be created.
