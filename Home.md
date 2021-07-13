@@ -39,3 +39,4 @@ Tests should be written for all files that are written with a programming langua
 - [bootstrap.ts](https://github.com/rpivo/deno-scripts/wiki/bootstrap.ts)
 - [build.ts](https://github.com/rpivo/deno-scripts/wiki/build.ts)
 - [serve.ts](https://github.com/rpivo/deno-scripts/wiki/serve.ts)
+- [update.ts]
