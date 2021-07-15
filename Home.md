@@ -41,4 +41,5 @@ Tests should be written for all files that are written with a programming langua
 - deploy.ts
 - [serve.ts](https://github.com/rpivo/deno-scripts/wiki/serve.ts)
 - test.ts
+- uninstall.ts
 - update.ts
