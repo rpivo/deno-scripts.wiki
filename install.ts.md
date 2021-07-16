@@ -13,3 +13,4 @@
 - 🆕 🔬 The install script **MUST** allow the user to install the script with a `--no-privileges` flag. This flag would turn off all privileges for install, which would force the user to manually set these privileges when calling scripts from the command line.
 - 🆕 🔬 The install script **MUST** allow the use of all native Deno flags for the native Deno `install` script. This script is merely a wrapper for `deno install`.
 - 🆕 🔬 The install script **MUST** allow the user to install scripts to a different location. Note that this is the equivalent as Deno's own `--root` flag for `deno install`.
+- 🆕 The parseArguments function **MUST** take all the arguments and generate an object of keys that represent flags and values that represent the values of these flags.
