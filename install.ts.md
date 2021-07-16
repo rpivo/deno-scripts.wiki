@@ -10,6 +10,6 @@
 - 🆕 🔬 The install script **MUST** check to see if other scripts exist that have the same name as one of the scripts being installed.
 - 🆕 🔬 The install script **MUST** alert the user when a script already exists with the same name as one of the scripts being installed.
 - 🆕 🔬 The install script **MUST** allow the user to type a different name in when there is a preinstalled script with the same name as one of the scripts currently being installed.
-- 🆕 The install script **MUST** allow the user to install the script with a `--no-privileges` flag. This flag would turn off all privileges for install, which would force the user to manually set these privileges when calling scripts from the command line.
-- 🆕 The install script **MUST** allow the use of all native Deno flags for the native Deno `install` script. This script is merely a wrapper for `deno install`.
-- 🆕 The install script **MUST** allow the user to install scripts to a different location. Note that this is the equivalent as Deno's own `--root` flag for `deno install`.
+- 🆕 🔬 The install script **MUST** allow the user to install the script with a `--no-privileges` flag. This flag would turn off all privileges for install, which would force the user to manually set these privileges when calling scripts from the command line.
+- 🆕 🔬 The install script **MUST** allow the use of all native Deno flags for the native Deno `install` script. This script is merely a wrapper for `deno install`.
+- 🆕 🔬 The install script **MUST** allow the user to install scripts to a different location. Note that this is the equivalent as Deno's own `--root` flag for `deno install`.
