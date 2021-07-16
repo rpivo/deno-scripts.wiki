@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- ✅ 🔬 The install script **MUST** install all available scripts in this repo, including the build, clean, serve, and test scripts.
+- ✅ 🔬 The install script **MUST** install all available scripts in this repo.
 - 🆕 🔬 The install script **MUST** default to installing the scripts at /Users/deno/.deno/bin.
 - 🆕 🔬 The install script **MUST** alert the user when bootstrapping has started.
 - 🆕 🔬 The install script **MUST** alert the user when bootstrapping is complete.
