@@ -4,9 +4,9 @@
 
 - ✅ 🔬 The install script **MUST** install all available scripts in this repo.
 - 🆕 🔬 The install script **MUST** default to installing the scripts at /Users/deno/.deno/bin.
-- 🆕 🔬 The install script **MUST** alert the user when bootstrapping has started.
-- 🆕 🔬 The install script **MUST** alert the user when bootstrapping is complete.
-- 🆕 🔬 The install script **MUST** alert the user when bootstrapping is unsuccessful, providing as much information as possible.
+- 🆕 🔬 The install script **MUST** alert the user when installation has started.
+- 🆕 🔬 The install script **MUST** alert the user when installation is complete.
+- 🆕 🔬 The install script **MUST** alert the user when installation is unsuccessful, providing as much information as possible.
 - 🆕 🔬 The install script **SHOULD** check to see if other scripts exist that have the same name as one of the scripts being installed.
 - 🆕 🔬 The install script **SHOULD** alert the user when a script already exists with the same name as one of the scripts being installed.
 - 🆕 🔬 The install script **SHOULD** allow the user to type a different name in when there is a preinstalled script with the same name as one of the scripts currently being installed.
