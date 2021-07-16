@@ -17,3 +17,4 @@
 - 🆕 &nbsp; The build script **MUST** deposit the bundled code in the "dist" folder after bundling.
 - 🆕 &nbsp; The build script **SHOULD** provide a flag to set the target folder to deposit the bundled files.
 - 🆕 &nbsp; The build script **SHOULD** provide a flag to set the source folder to be built.
+- 🆕 The build script **MUST** allow the use of all native Deno flags for the native Deno `bundle` script. This script is merely a wrapper for `Deno bundle`.
