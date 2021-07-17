@@ -37,7 +37,7 @@ Tests should be written for all files that are written with a programming langua
 
 ## Outline
 - util
-  - log.ts
+  - [log.ts](https://github.com/rpivo/deno-scripts/wiki/util:log.ts)
   - [runCommand.ts](https://github.com/rpivo/deno-scripts/wiki/util:runCommand.ts)
 - [build.ts](https://github.com/rpivo/deno-scripts/wiki/build.ts)
 - deploy.ts
