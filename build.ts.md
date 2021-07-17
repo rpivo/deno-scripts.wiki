@@ -5,10 +5,10 @@
 - 🆕 🔬 The build script **MUST** run the clean function before building.
 - 🆕 🔬 The build script **MUST** call the lint function before building.
 - 🆕 🔬 The build script **MUST** alert the user when linting has started.
-- 🆕 The build script **MUST** alert the user when linting is complete.
-- 🆕 The build script **MUST** format all source code before building.
-- 🆕 The build script **MUST** alert the user when formatting has started.
-- 🆕 The build script **MUST** alert the user when formatting is complete.
+- 🆕 🔬 The build script **MUST** alert the user when linting is complete.
+- 🆕 🔬 The build script **MUST** format all source code before building.
+- 🆕 🔬 The build script **MUST** alert the user when formatting has started.
+- 🆕 🔬 The build script **MUST** alert the user when formatting is complete.
 - 🆕 The build script **MUST** alert the user when building has started.
 - 🆕 The build script **MUST** alert the user when building is complete.
 - 🆕 The build script **MUST** alert the user when building is unsuccessful, providing as much information as possible.
