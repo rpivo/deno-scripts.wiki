@@ -48,3 +48,7 @@ Tests should be written for all files that are written with a programming langua
 - [test.ts](https://github.com/rpivo/deno-scripts/wiki/test.ts)
 - uninstall.ts
 - update.ts
+
+## Documents
+- README.md
+- scripts.toml
