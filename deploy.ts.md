@@ -7,4 +7,4 @@
 - 🆕 The deploy script **MUST** alert the user when deployment has started.
 - 🆕 The deploy script **MUST** alert the user when deployment has completed.
 - 🆕 The deploy script **MUST** an error has occurred during deployment, making the deployment unsuccessful.
-- 🆕 The deploy script **MUST** ask the user where they would like to deploy if this information can't be inferred by other means.
+- 🆕 The deploy script **MUST** ask the user where they would like to deploy if the deployment location can't be inferred by other means.
