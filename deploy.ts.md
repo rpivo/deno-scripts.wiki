@@ -3,3 +3,6 @@
 ## Requirements
 
 - 🆕 The deploy script **MUST** run the build script before deploying.
+- 🆕 The deploy script **MUST** deploy the contents of the output folder to the given deploy location successfully.
+- 🆕 The deploy script **MUST** alert the user when deployment has started.
+- 🆕 The deploy script **MUST** alert the user when deployment has completed.
