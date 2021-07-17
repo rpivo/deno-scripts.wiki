@@ -50,5 +50,5 @@ Tests should be written for all files that are written with a programming langua
 - update.ts
 
 ## Documents
-- README.md
-- scripts.toml
+- README.md: High-level documentation.
+- scripts.toml: configuration file for each project that uses deno-scripts.
