@@ -15,3 +15,5 @@
 - ✅ 🔬 The install script **MUST** allow the user to install scripts to a different location. Note that this is the equivalent as Deno's own `--root` flag for `deno install`.
 - ✅ 🔬 The parseArguments function **MUST** take all the arguments and generate an object of keys that represent flags and values that represent the values of these flags.
 - 🆕 🔬 The parseArguments function **MUST** remove keys that do not have a value.
+- 🆕 The install script must generate a default scripts.toml file.
+- 🆕 The install script must store the default scripts.toml file in Deno's default cache location.
