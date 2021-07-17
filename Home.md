@@ -40,6 +40,7 @@ Tests should be written for all files that are written with a programming langua
   - [log.ts](https://github.com/rpivo/deno-scripts/wiki/util:log.ts)
   - [runCommand.ts](https://github.com/rpivo/deno-scripts/wiki/util:runCommand.ts)
 - [build.ts](https://github.com/rpivo/deno-scripts/wiki/build.ts)
+- clean.ts
 - [deploy.ts](https://github.com/rpivo/deno-scripts/wiki/deploy.ts)
 - [install.ts](https://github.com/rpivo/deno-scripts/wiki/install.ts)
 - [serve.ts](https://github.com/rpivo/deno-scripts/wiki/serve.ts)
