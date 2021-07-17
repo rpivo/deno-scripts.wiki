@@ -3,6 +3,8 @@
 ## Requirements
 
 - 🆕 🔬 The build script **MUST** run the clean script before building.
+- 🆕 The build script **MUST** alert the user when cleaning has started.
+- 🆕 The build script **MUST** alert the user when cleaning is complete.
 - 🆕 🔬 The build script **MUST** call the lint function before building.
 - 🆕 🔬 The build script **MUST** alert the user when linting has started.
 - 🆕 🔬 The build script **MUST** alert the user when linting is complete.
