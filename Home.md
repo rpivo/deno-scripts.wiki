@@ -35,7 +35,7 @@ Additionally, all requirements in source code files **MUST** have an associated 
 
 Tests should be written for all files that are written with a programming language. When tests are not required for a particular file, the reasons for this should be clearly stated in the wiki.
 
-## Outline
+## Code Outline
 - util
   - [log.ts](https://github.com/rpivo/deno-scripts/wiki/util:log.ts)
   - prompt.ts
