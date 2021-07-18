@@ -6,8 +6,8 @@
 
 - 🆕 🔬 The serve script **MUST** alert the user once the server is functional, providing a link to the served port.
 - 🆕 🔬 The serve script **MUST** create a server on localhost:0, unless a port is specified in a locally defined scripts.toml file.
-- 🆕 The serve script **MUST** check the local scripts.toml file for the port to be used for serving as a default.
-- 🆕 The serve script **MUST** check the local scripts.toml file for the "disable refresh" setting to determine whether or not the server should refresh on changes.
+- 🆕 🔬 The serve script **MUST** check the local scripts.toml file for the port to be used for serving as a default.
+- 🆕 🔬 The serve script **MUST** check the local scripts.toml file for the "disable refresh" setting to determine whether or not the server should refresh on changes.
 - 🆕 🔬 By creating a connection to localhost:0 ,the serve script **MUST** pick a random localhost port to serve on, so long as that port is not in use.
 - 🆕 🔬 The serve script **MUST** provide an error message if the server could not be created.
 - 🆕 🔬 The serve script **MUST** exit the process if the server could not be created.
