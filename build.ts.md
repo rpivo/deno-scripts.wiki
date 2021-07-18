@@ -13,8 +13,8 @@
 - 🆕 🔬 The build script **MUST** run the clean script before building.
 
 ### configuration
-- 🆕 The build script **MUST** check scripts.toml to get the source folder of the project, if it exists.
-- 🆕 The build script **MUST** check scripts.toml to get the target folder of the project, if it exists.
+- 🆕 🔬 The build script **MUST** check scripts.toml to get the source folder of the project, if it exists.
+- 🆕 🔬 The build script **MUST** check scripts.toml to get the target folder of the project, if it exists.
 - 🆕 🔬 The build script **SHOULD** provide a flag to set the target folder to deposit the bundled files.
 - 🆕 🔬 The build script **SHOULD** provide a flag to set the source folder to be built.
 - 🆕 🔬 The build script **MUST** allow the use of all native Deno flags for the native Deno `bundle` script. This script is merely a wrapper for `Deno bundle`.
