@@ -7,7 +7,7 @@
 - 🆕 🔬 The build script **MUST** alert the user when building is complete.
 - 🆕 🔬 The build script **MUST** alert the user when building is unsuccessful, providing as much information as possible.
 - 🆕 🔬 The build script **MUST** bundle all source code after linting and formatting.
-- 🆕 🔬 The build script **MUST** deposit the bundled code in the "dist" folder after bundling.
+- 🆕 🔬 The build script **MUST** deposit the bundled code in the target folder after bundling.
 
 ### clean
 - 🆕 🔬 The build script **MUST** run the clean script before building.
