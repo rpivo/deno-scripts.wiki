@@ -3,7 +3,7 @@
 ## Requirements
 
 ### install
-- ✅ 🔬 The install script **MUST** install all available scripts in this repo if the `--scripts` flag is not used.
+- 🚧 🔬 The install script **MUST** install all available scripts in this repo if the `--scripts` flag is not used.
 - 🆕 🔬 The install script **MUST** default to installing the scripts at /Users/deno/.deno/bin.
 - 🆕 🔬 The install script **MUST** alert the user when installation has started.
 - 🆕 🔬 The install script **MUST** alert the user when installation is complete.
